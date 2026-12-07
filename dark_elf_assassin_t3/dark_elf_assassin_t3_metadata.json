@@ -1,0 +1,40 @@
+{
+  "name": "DarkElfAssassinT3",
+  "description": "Outlineless 32x32 Dark Elf Assassin Tier 3 (Eclipse Shadowlord) with Obsidian-Ruby Eclipse Circlet, sleek long flowing silver hair, draped crimson scarf and Eclipse Kris Dagger (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "dagger": "DarkElfAssassinT3_dagger.png (32x32, groundY=29)",
+    "shadow_arc": "DarkElfAssassinT3_shadow_arc.png (32x32, groundY=29)"
+  }
+}

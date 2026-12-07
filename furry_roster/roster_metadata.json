@@ -1,0 +1,475 @@
+{
+  "pack": "FurryRace_Concepts",
+  "description": "5 Furry / Were-Beast hero concepts in 32x32 outlineless hue-shifted style (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "count": 21,
+  "characters": [
+    {
+      "index": 1,
+      "id": "01_Fenrir_Werewolf",
+      "race": "Werewolf",
+      "job": "Crimson Fang",
+      "hook": "Protruding silver wolf muzzle, pointed ears, bushy tail, crimson scarf & fang-blade",
+      "file": "01_Fenrir_Werewolf.png",
+      "bounds": {
+        "x": [
+          5,
+          24
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 14,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 2,
+      "id": "02_Moon_Werebunny",
+      "race": "Werebunny",
+      "job": "Moon Warden",
+      "hook": "Long rabbit ears, rosy bunny muzzle, fluffy cotton tail & heavy Moon Gold Hammer",
+      "file": "02_Moon_Werebunny.png",
+      "bounds": {
+        "x": [
+          5,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 3,
+      "id": "03_Ember_Foxkin",
+      "race": "Foxkin",
+      "job": "Ember Rogue",
+      "hook": "Amber fox snout, black-tipped fox ears, huge white-tipped tail, teal vest & twin kris",
+      "file": "03_Ember_Foxkin.png",
+      "bounds": {
+        "x": [
+          4,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 4,
+      "id": "04_Glacier_Werebear",
+      "race": "Werebear",
+      "job": "Polar Bruin",
+      "hook": "Polar bear brawler with round ears, frost armor & spiked glacier gauntlets",
+      "file": "04_Glacier_Werebear.png",
+      "bounds": {
+        "x": [
+          4,
+          22
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 5,
+      "id": "05_Crimson_Weretiger",
+      "race": "Weretiger",
+      "job": "Sunfang Monk",
+      "hook": "Striped amber tiger cheeks, crisp white muzzle, crimson gi & tiger spear-glaive",
+      "file": "05_Crimson_Weretiger.png",
+      "bounds": {
+        "x": [
+          4,
+          25
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 6,
+      "id": "06_Frostpelt_Chief_Bear",
+      "race": "Werebear",
+      "job": "Frostpelt Chief",
+      "hook": "Wolf-fur shoulder cloak, brow scar, navy armor & spiked ice gauntlets",
+      "file": "06_Frostpelt_Chief_Bear.png",
+      "bounds": {
+        "x": [
+          3,
+          20
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 13,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 7,
+      "id": "07_Nordic_Grizzly_Bear",
+      "race": "Werebear",
+      "job": "Nordic Bruin",
+      "hook": "Cinnamon grizzly bear with horned iron helm, red cape & bronze power gauntlets",
+      "file": "07_Nordic_Grizzly_Bear.png",
+      "bounds": {
+        "x": [
+          4,
+          20
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 8,
+      "id": "08_Runic_Monk_Bear",
+      "race": "Werebear",
+      "job": "Runic Berserker",
+      "hook": "Red headband polar bear with glowing chest runes, dark hakama & chain-ice cestus",
+      "file": "08_Runic_Monk_Bear.png",
+      "bounds": {
+        "x": [
+          4,
+          22
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 9,
+      "id": "09_Aegis_Fist_Bear",
+      "race": "Werebear",
+      "job": "Sunfist Paladin",
+      "hook": "Snow bear monk in ivory-gold paladin mantle wielding giant sun-gold power fists",
+      "file": "09_Aegis_Fist_Bear.png",
+      "bounds": {
+        "x": [
+          5,
+          21
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 10,
+      "id": "10_Magma_Wereboar",
+      "race": "Wereboar",
+      "job": "Forge Tusk",
+      "hook": "Spiked ember-mane Wereboar with curved ivory tusks & molten magma forge gauntlets",
+      "file": "10_Magma_Wereboar.png",
+      "bounds": {
+        "x": [
+          4,
+          21
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 11,
+      "id": "11_Onyx_Panther_Striker",
+      "race": "Pantherkin",
+      "job": "Jade Claw",
+      "hook": "Sleek obsidian panther with emerald eyes, curved feline tail & bladed emerald gauntlets",
+      "file": "11_Onyx_Panther_Striker.png",
+      "bounds": {
+        "x": [
+          4,
+          22
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 12,
+      "id": "12_Honey_Badger_Brawler",
+      "race": "Badgerkin",
+      "job": "Fang Rogue",
+      "hook": "Iconic white-striped badger crown, leather vest, scarlet wraps & twin steel daggers",
+      "file": "12_Honey_Badger_Brawler.png",
+      "bounds": {
+        "x": [
+          4,
+          24
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 13,
+      "id": "13_Stag_Druid",
+      "race": "Stagkin",
+      "job": "Sun-Priest",
+      "hook": "Ivory & gold vestments, lapis tabard, oak antlers & glowing Astral Relic Grimoire",
+      "file": "13_Stag_Druid.png",
+      "bounds": {
+        "x": [
+          6,
+          24
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 13,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 14,
+      "id": "14_Highland_Ram_Vanguard",
+      "race": "Ramkin",
+      "job": "Horn Vanguard",
+      "hook": "Spiral golden ram horns, fluffy ivory wool fleece, crimson coat & brass buckler-fist",
+      "file": "14_Highland_Ram_Vanguard.png",
+      "bounds": {
+        "x": [
+          5,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 15,
+      "id": "15_Crimson_Hawk_Lancer",
+      "race": "Hawkkin",
+      "job": "Sky Lancer",
+      "hook": "Fierce raptor crest, hooked gold beak, folded crimson wings & silver sky spear",
+      "file": "15_Crimson_Hawk_Lancer.png",
+      "bounds": {
+        "x": [
+          5,
+          24
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 16,
+      "id": "16_Snow_Lynx_Claw",
+      "race": "Lynxkin",
+      "job": "Frost Striker",
+      "hook": "Black-tufted long lynx ears, fluffy cheek ruffs, plum hood-cape & dual ice-claw gauntlets",
+      "file": "16_Snow_Lynx_Claw.png",
+      "bounds": {
+        "x": [
+          5,
+          20
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 17,
+      "id": "17_Jade_Frog_Monk",
+      "race": "Frogkin",
+      "job": "Lotus Monk",
+      "hook": "Top-perched golden frog eyes, wide cream throat, crimson beads & bamboo lotus knuckles",
+      "file": "17_Jade_Frog_Monk.png",
+      "bounds": {
+        "x": [
+          5,
+          19
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 18,
+      "id": "18_Abyssal_Bat_Alchemist",
+      "race": "Batkin",
+      "job": "Night Alchemist",
+      "hook": "Giant radar bat ears, scalloped midnight wings, snub nose & glowing potion gauntlets",
+      "file": "18_Abyssal_Bat_Alchemist.png",
+      "bounds": {
+        "x": [
+          4,
+          19
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 19,
+      "id": "19_Desert_Gator_Juggernaut",
+      "race": "Gatorkin",
+      "job": "Sand Bruiser",
+      "hook": "Toothed emerald crocodile snout, ridged reptile tail, pharaoh gold collar & bronze gauntlets",
+      "file": "19_Desert_Gator_Juggernaut.png",
+      "bounds": {
+        "x": [
+          4,
+          20
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 20,
+      "id": "20_Red_Panda_Monk",
+      "race": "Pandakin",
+      "job": "Lantern Brawler",
+      "hook": "Rust-red panda fur, bright white cheek patches, ringed bushy tail & brass-jade gauntlets",
+      "file": "20_Red_Panda_Monk.png",
+      "bounds": {
+        "x": [
+          4,
+          21
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 21,
+      "id": "21_Iron_Bull_Minotaur",
+      "race": "Minotaur",
+      "job": "Ironhorn Titan",
+      "hook": "Curved ivory bull horns, golden nose-ring, crimson shoulder armor & molten pillar fists",
+      "file": "21_Iron_Bull_Minotaur.png",
+      "bounds": {
+        "x": [
+          4,
+          20
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    }
+  ]
+}

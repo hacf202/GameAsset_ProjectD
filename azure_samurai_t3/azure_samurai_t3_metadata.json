@@ -1,0 +1,40 @@
+{
+  "name": "AzureSamuraiT3",
+  "description": "Outlineless 32x32 Tier 3 Imperial Azure Shogun with rounded Royal Indigo Kabuto, towering branched golden horns, cascading snow-white mane, soft-draped crimson cape, vertical-layered O-Yoroi armor, golden greaves and glowing curved Spirit Odachi (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "odachi": "AzureSamuraiT3_odachi.png (32x32, groundY=29)",
+    "slash_wave": "AzureSamuraiT3_slash_wave.png (32x32)"
+  }
+}

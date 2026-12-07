@@ -1,0 +1,152 @@
+{
+  "pack": "FantasyRoster20_HeroScale",
+  "description": "20 hero-scale (17-20px) distinct fantasy concepts in 32x32 outlineless game style (Ground Y=29) matching Warrior/Peasant/FrostMage proportions",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "characters": [
+    {
+      "index": 1,
+      "id": "01_Sunwing_Valkyrie",
+      "race": "Valkyrie",
+      "job": "Sunblade",
+      "file": "01_Sunwing_Valkyrie.png"
+    },
+    {
+      "index": 2,
+      "id": "02_Abyssal_Paladin",
+      "race": "Dreadborn",
+      "job": "Eclipse Knight",
+      "file": "02_Abyssal_Paladin.png"
+    },
+    {
+      "index": 3,
+      "id": "03_Oni_Blademaster",
+      "race": "Oni",
+      "job": "Demon Ronin",
+      "file": "03_Oni_Blademaster.png"
+    },
+    {
+      "index": 4,
+      "id": "04_Dwarf_Forgeguard",
+      "race": "Dwarf",
+      "job": "Forgeguard",
+      "file": "04_Dwarf_Forgeguard.png"
+    },
+    {
+      "index": 5,
+      "id": "05_Minotaur_Warchief",
+      "race": "Minotaur",
+      "job": "Executioner",
+      "file": "05_Minotaur_Warchief.png"
+    },
+    {
+      "index": 6,
+      "id": "06_Kitsune_Spellblade",
+      "race": "Kitsune",
+      "job": "Fox Dancer",
+      "file": "06_Kitsune_Spellblade.png"
+    },
+    {
+      "index": 7,
+      "id": "07_Witchhunter_Pistoleer",
+      "race": "Human",
+      "job": "Inquisitor",
+      "file": "07_Witchhunter_Pistoleer.png"
+    },
+    {
+      "index": 8,
+      "id": "08_Tengu_Galeblade",
+      "race": "Tengu",
+      "job": "Storm Strider",
+      "file": "08_Tengu_Galeblade.png"
+    },
+    {
+      "index": 9,
+      "id": "09_Harlequin_Jester",
+      "race": "Fey",
+      "job": "Trickster",
+      "file": "09_Harlequin_Jester.png"
+    },
+    {
+      "index": 10,
+      "id": "10_Shark_Buccaneer",
+      "race": "Sharkkin",
+      "job": "Corsair",
+      "file": "10_Shark_Buccaneer.png"
+    },
+    {
+      "index": 11,
+      "id": "11_Astral_Witch",
+      "race": "Human",
+      "job": "Astral Witch",
+      "file": "11_Astral_Witch.png"
+    },
+    {
+      "index": 12,
+      "id": "12_Chrono_Scholar",
+      "race": "Human",
+      "job": "Time Weaver",
+      "file": "12_Chrono_Scholar.png"
+    },
+    {
+      "index": 13,
+      "id": "13_Plague_Alchemist",
+      "race": "Alchemist",
+      "job": "Blight Doctor",
+      "file": "13_Plague_Alchemist.png"
+    },
+    {
+      "index": 14,
+      "id": "14_Crystal_Geomancer",
+      "race": "Crystalborn",
+      "job": "Prism Warden",
+      "file": "14_Crystal_Geomancer.png"
+    },
+    {
+      "index": 15,
+      "id": "15_Ifrit_Pyrolord",
+      "race": "Ifrit",
+      "job": "Pyrolord",
+      "file": "15_Ifrit_Pyrolord.png"
+    },
+    {
+      "index": 16,
+      "id": "16_Reaper_Wraith",
+      "race": "Grim Reaper",
+      "job": "Soul Harvester",
+      "file": "16_Reaper_Wraith.png"
+    },
+    {
+      "index": 17,
+      "id": "17_Phantom_Lantern",
+      "race": "Spirit",
+      "job": "Soul Keeper",
+      "file": "17_Phantom_Lantern.png"
+    },
+    {
+      "index": 18,
+      "id": "18_Moth_Oracle",
+      "race": "LunarMoth",
+      "job": "Dream Priestess",
+      "file": "18_Moth_Oracle.png"
+    },
+    {
+      "index": 19,
+      "id": "19_Clockwork_Automaton",
+      "race": "Automaton",
+      "job": "Brass Sentinel",
+      "file": "19_Clockwork_Automaton.png"
+    },
+    {
+      "index": 20,
+      "id": "20_Fallen_Archon",
+      "race": "Fallen Seraph",
+      "job": "Ash Archon",
+      "file": "20_Fallen_Archon.png"
+    }
+  ]
+}

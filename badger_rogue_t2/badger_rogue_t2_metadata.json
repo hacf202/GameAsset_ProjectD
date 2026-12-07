@@ -1,0 +1,40 @@
+{
+  "name": "BadgerRogueT2",
+  "description": "Outlineless 32x32 Honey Badger Rogue Tier 2 (Shadow Scout) with flat white dorsal cap, crimson-gold headband & scarf tail, leather armor, gold belt and Balanced Dual Short Swords (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "short_sword": "BadgerRogueT2_short_sword.png (32x32, groundY=29)",
+    "slash_arc": "BadgerRogueT2_slash_arc.png (32x32, groundY=29)"
+  }
+}

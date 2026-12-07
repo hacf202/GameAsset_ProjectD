@@ -1,0 +1,40 @@
+{
+  "name": "FrostMage",
+  "description": "Feminine Royal Frost Mage with tucked classic eyes, flowing golden-blonde waves, bell-gown, and Crescent Frost Scepter",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "staff": "FrostMage_staff.png (32x32, groundY=29)",
+    "ice_bolt": "FrostMage_ice_bolt.png (32x32, groundY=29)"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "pack": "SpiritRace_Concepts",
+  "description": "5 Spirit race hero concepts in 32x32 outlineless hue-shifted style (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "count": 5,
+  "characters": [
+    {
+      "index": 1,
+      "id": "01_Sylvan_Wisp",
+      "race": "Spirit",
+      "job": "Sylvan Wisp",
+      "hook": "Floating mint forest spirit with sprout antlers, teal robe & lotus dew staff",
+      "file": "01_Sylvan_Wisp.png",
+      "bounds": {
+        "x": [
+          7,
+          24
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 14,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 2,
+      "id": "02_Azure_Lantern_Spirit",
+      "race": "Spirit",
+      "job": "Tide Wisp Maiden",
+      "hook": "Floating aqua maiden with luminous wisp buns, cobalt hair & hanging fox-fire lantern",
+      "file": "02_Azure_Lantern_Spirit.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 15,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 3,
+      "id": "03_Astral_Seraph_Spirit",
+      "race": "Spirit",
+      "job": "Starlight Fairy",
+      "hook": "Winged astral spirit with crescent crown, violet tunic & starlight wand",
+      "file": "03_Astral_Seraph_Spirit.png",
+      "bounds": {
+        "x": [
+          4,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 14,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 4,
+      "id": "04_Soulflame_Guardian",
+      "race": "Spirit",
+      "job": "Onibi Revenant",
+      "hook": "Hollow-masked phantom knight with sweeping cyan soulflame & ghost odachi",
+      "file": "04_Soulflame_Guardian.png",
+      "bounds": {
+        "x": [
+          5,
+          24
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 5,
+      "id": "05_Sakura_Shrine_Spirit",
+      "race": "Spirit",
+      "job": "Blossom Spirit",
+      "hook": "Floating sakura spirit with golden halo, kitsune ears, ivory collar & sakura yumi bow",
+      "file": "05_Sakura_Shrine_Spirit.png",
+      "bounds": {
+        "x": [
+          6,
+          23
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 14,
+      "comps": 1,
+      "ok": true
+    }
+  ]
+}

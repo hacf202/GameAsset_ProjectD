@@ -1,0 +1,453 @@
+{
+  "pack": "FantasyRosterOptions20_Heroes",
+  "description": "20 distinct heroic fantasy RPG character concepts in 32x32 outlineless hue-shifted style (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "count": 20,
+  "characters": [
+    {
+      "index": 1,
+      "id": "01_Dragon_Dragoon",
+      "race": "Dragonkin",
+      "job": "Sky Dragoon",
+      "hook": "Compact chibi stance, winged helm & lance",
+      "file": "01_Dragon_Dragoon.png",
+      "bounds": {
+        "x": [
+          6,
+          25
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 2,
+      "id": "02_Lion_Crusader",
+      "race": "Leonin",
+      "job": "Solar Templar",
+      "hook": "Spiked lion mane & sun kite shield",
+      "file": "02_Lion_Crusader.png",
+      "bounds": {
+        "x": [
+          6,
+          26
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 3,
+      "id": "03_Wolf_Berserker",
+      "race": "Wolfkin",
+      "job": "Frost Fang",
+      "hook": "Wolf ears, fur mantle & twin-bit greataxe",
+      "file": "03_Wolf_Berserker.png",
+      "bounds": {
+        "x": [
+          6,
+          26
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 4,
+      "id": "04_Blood_Dragoon",
+      "race": "Demonkin",
+      "job": "Crimson Lancer",
+      "hook": "Demon horns, crimson scale & glaive",
+      "file": "04_Blood_Dragoon.png",
+      "bounds": {
+        "x": [
+          6,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 5,
+      "id": "05_Jade_Guardian",
+      "race": "Human",
+      "job": "Jade Martialist",
+      "hook": "Emerald headband, white gi & jade guandao",
+      "file": "05_Jade_Guardian.png",
+      "bounds": {
+        "x": [
+          6,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 6,
+      "id": "06_Wind_Bard",
+      "race": "HalfElf",
+      "job": "Minstrel Bard",
+      "hook": "Plumed emerald hat & golden war-harp",
+      "file": "06_Wind_Bard.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 7,
+      "id": "07_Raven_Shadowblade",
+      "race": "Human",
+      "job": "Night Assassin",
+      "hook": "Raven cowl, feather cloak & dual daggers",
+      "file": "07_Raven_Shadowblade.png",
+      "bounds": {
+        "x": [
+          5,
+          24
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 8,
+      "id": "08_Desert_BladeDancer",
+      "race": "Sunborn",
+      "job": "Mirage Scimitar",
+      "hook": "Crimson headwrap & twin curved scimitars",
+      "file": "08_Desert_BladeDancer.png",
+      "bounds": {
+        "x": [
+          5,
+          26
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 9,
+      "id": "09_Beast_Falconer",
+      "race": "WildElf",
+      "job": "Sky Falconer",
+      "hook": "Perched shoulder falcon & recurve bow",
+      "file": "09_Beast_Falconer.png",
+      "bounds": {
+        "x": [
+          5,
+          26
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 10,
+      "id": "10_Crimson_Redmage",
+      "race": "Human",
+      "job": "Arcane Fencer",
+      "hook": "Tricorne cape, estoc & emerald spell",
+      "file": "10_Crimson_Redmage.png",
+      "bounds": {
+        "x": [
+          4,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 11,
+      "id": "11_Solar_Priestess",
+      "race": "SunElf",
+      "job": "Dawn Cleric",
+      "hook": "Sunburst crown, ivory robe & sun staff",
+      "file": "11_Solar_Priestess.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 12,
+      "id": "12_Starlight_Oracle",
+      "race": "Celestial",
+      "job": "Astrologer",
+      "hook": "Crescent hat, silver hair & moon staff",
+      "file": "12_Starlight_Oracle.png",
+      "bounds": {
+        "x": [
+          6,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 13,
+      "id": "13_Runic_Spellblade",
+      "race": "Human",
+      "job": "Arcane Knight",
+      "hook": "Silver circlet, violet plate & rune sword",
+      "file": "13_Runic_Spellblade.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 14,
+      "id": "14_Sakura_Onmyoji",
+      "race": "Spirit",
+      "job": "Shrine Mystic",
+      "hook": "Sakura hair ribbon, hakama & gohei",
+      "file": "14_Sakura_Onmyoji.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 10,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 15,
+      "id": "15_Phoenix_Pyromancer",
+      "race": "Fireborn",
+      "job": "Ember Sorcerer",
+      "hook": "Flame gold hair & phoenix fire staff",
+      "file": "15_Phoenix_Pyromancer.png",
+      "bounds": {
+        "x": [
+          7,
+          26
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 16,
+      "id": "16_Orc_Warlord",
+      "race": "HighOrc",
+      "job": "Iron Chieftain",
+      "hook": "Broad tusked orc & spiked warhammer",
+      "file": "16_Orc_Warlord.png",
+      "bounds": {
+        "x": [
+          5,
+          26
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 17,
+      "id": "17_Vampire_Lord",
+      "race": "Vampire",
+      "job": "Blood Sovereign",
+      "hook": "High-collared Dracula cape & ruby rapier",
+      "file": "17_Vampire_Lord.png",
+      "bounds": {
+        "x": [
+          5,
+          23
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 18,
+      "id": "18_Angel_Archon",
+      "race": "Seraph",
+      "job": "Dawn Archon",
+      "hook": "White feathered wings, halo & sunsword",
+      "file": "18_Angel_Archon.png",
+      "bounds": {
+        "x": [
+          4,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 19,
+      "id": "19_Alchemist_Artificer",
+      "race": "Gnome",
+      "job": "Brass Artificer",
+      "hook": "Brass goggles, blue potion belt & cannon",
+      "file": "19_Alchemist_Artificer.png",
+      "bounds": {
+        "x": [
+          9,
+          26
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 11,
+      "comps": 1,
+      "ok": true
+    },
+    {
+      "index": 20,
+      "id": "20_Shadow_Reaver",
+      "race": "DarkElf",
+      "job": "Abyssal Knight",
+      "hook": "Pointed-ear dark elf & violet blade",
+      "file": "20_Shadow_Reaver.png",
+      "bounds": {
+        "x": [
+          6,
+          25
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 9,
+      "comps": 1,
+      "ok": true
+    }
+  ]
+}

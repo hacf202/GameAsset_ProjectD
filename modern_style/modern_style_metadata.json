@@ -1,0 +1,225 @@
+{
+  "cluster_name": "Modern Style Sprite Cluster",
+  "description": "Consolidated visual comparison & tracking hub for all 11 New-Style packs and 3 concept rosters (original folders kept in place).",
+  "total_animated_packs": 11,
+  "total_concept_rosters": 3,
+  "packs": [
+    {
+      "group": "Dragonkin Trio",
+      "folder": "dragon_spellmaiden",
+      "rel_path": "../dragon_spellmaiden",
+      "prefix": "DragonSpellmaiden",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/148px/FW=4) - Batch 1 Rev 2",
+      "metrics": {
+        "h": 18,
+        "px": 148,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "halberd": "DragonSpellmaiden_halberd.png (32x32, groundY=29)",
+        "halberd_slash": "DragonSpellmaiden_halberd_slash.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Dragonkin Trio",
+      "folder": "obsidian_draker",
+      "rel_path": "../obsidian_draker",
+      "prefix": "ObsidianDraker",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/134px/FW=4) - Batch 1",
+      "metrics": {
+        "h": 18,
+        "px": 134,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "greatsword": "ObsidianDraker_greatsword.png (32x32, groundY=29)",
+        "storm_wave": "ObsidianDraker_storm_wave.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Dragonkin Trio",
+      "folder": "azure_dragoon",
+      "rel_path": "../azure_dragoon",
+      "prefix": "AzureDragoon",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/131px/FW=4) - Batch 1 Rev 2",
+      "metrics": {
+        "h": 18,
+        "px": 131,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "lance": "AzureDragoon_lance.png (32x32, groundY=29)",
+        "pierce_wave": "AzureDragoon_pierce_wave.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Spirit Trio",
+      "folder": "tide_wisp_spirit",
+      "rel_path": "../tide_wisp_spirit",
+      "prefix": "TideWispSpirit",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/120px/FW=2) - Batch 3 Rev 6",
+      "metrics": {
+        "h": 18,
+        "px": 120,
+        "foot_w": 2,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "lantern": "TideWispSpirit_lantern.png (32x32, groundY=29)",
+        "wisp_bolt": "TideWispSpirit_wisp_bolt.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Spirit Trio",
+      "folder": "onibi_revenant",
+      "rel_path": "../onibi_revenant",
+      "prefix": "OnibiRevenant",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/117px/FW=2) - Batch 3 Rev 8",
+      "metrics": {
+        "h": 18,
+        "px": 117,
+        "foot_w": 2,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "odachi": "OnibiRevenant_odachi.png (32x32, groundY=29)",
+        "soul_slash": "OnibiRevenant_soul_slash.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Spirit Trio",
+      "folder": "blossom_spirit",
+      "rel_path": "../blossom_spirit",
+      "prefix": "BlossomSpirit",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/130px/FW=2) - Batch 3 Rev 6",
+      "metrics": {
+        "h": 18,
+        "px": 130,
+        "foot_w": 2,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "bow": "BlossomSpirit_bow.png (32x32, groundY=29)",
+        "petal_arrow": "BlossomSpirit_petal_arrow.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Furry Squad (Benchmark)",
+      "folder": "catfolk_duelist",
+      "rel_path": "../catfolk_duelist",
+      "prefix": "CatfolkDuelist",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/115px/FW=4) - Batch 2",
+      "metrics": {
+        "h": 18,
+        "px": 115,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "rapier": "CatfolkDuelist_rapier.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Furry Squad (Benchmark)",
+      "folder": "onyx_panther",
+      "rel_path": "../onyx_panther",
+      "prefix": "OnyxPanther",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/130px/FW=4) - Batch 2 Rev 4",
+      "metrics": {
+        "h": 18,
+        "px": 130,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "jade_katar": "OnyxPanther_jade_katar.png (32x32, groundY=29)",
+        "claw_slash": "OnyxPanther_claw_slash.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Furry Squad (Benchmark)",
+      "folder": "runic_bear",
+      "rel_path": "../runic_bear",
+      "prefix": "RunicBear",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/138px/FW=4) - Batch 2",
+      "metrics": {
+        "h": 18,
+        "px": 138,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "cestus": "RunicBear_cestus.png (32x32, groundY=29)",
+        "frost_burst": "RunicBear_frost_burst.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Furry Squad (Benchmark)",
+      "folder": "badger_rogue",
+      "rel_path": "../badger_rogue",
+      "prefix": "BadgerRogue",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (18px/136px/FW=4) - Batch 2 Rev 5",
+      "metrics": {
+        "h": 18,
+        "px": 136,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "dagger": "BadgerRogue_dagger.png (32x32, groundY=29)",
+        "slash_arc": "BadgerRogue_slash_arc.png (32x32, groundY=29)"
+      }
+    },
+    {
+      "group": "Furry Squad (Benchmark)",
+      "folder": "stag_priest",
+      "rel_path": "../stag_priest",
+      "prefix": "StagPriest",
+      "status": "legacy_classic",
+      "focus_note": "Converted to Classic Core (19px/147px/FW=4) - Batch 2",
+      "metrics": {
+        "h": 19,
+        "px": 147,
+        "foot_w": 4,
+        "all_17f_ok": true
+      },
+      "separate_parts": {
+        "grimoire": "StagPriest_grimoire.png (32x32, groundY=29)",
+        "sun_bolt": "StagPriest_sun_bolt.png (32x32, groundY=29)"
+      }
+    }
+  ],
+  "concept_rosters": [
+    {
+      "folder": "fantasy_roster_options_20",
+      "rel_path": "../fantasy_roster_options_20",
+      "label": "20 Dragonkin/Fantasy Options Roster",
+      "concept_count": 20
+    },
+    {
+      "folder": "spirit_roster",
+      "rel_path": "../spirit_roster",
+      "label": "5 Spirit Race Concepts",
+      "concept_count": 5
+    },
+    {
+      "folder": "furry_roster",
+      "rel_path": "../furry_roster",
+      "label": "21 Furry Race Concepts",
+      "concept_count": 21
+    }
+  ]
+}

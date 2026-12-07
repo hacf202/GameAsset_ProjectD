@@ -1,0 +1,40 @@
+{
+  "name": "MerfolkTidecaller",
+  "description": "Outlineless 32x32 Merfolk Tidecaller with flowing ocean hair, coral crown sprig, seashell top, J-curved fish tail, coral V-fin & Golden Trident (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "trident": "MerfolkTidecaller_trident.png (32x32, groundY=29)",
+    "projectile": "MerfolkTidecaller_projectile.png (32x32 tidal wave-bolt)"
+  }
+}

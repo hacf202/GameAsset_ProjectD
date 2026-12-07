@@ -1,0 +1,40 @@
+{
+  "name": "StagPriest",
+  "description": "Outlineless 32x32 Classic Core Stag Sun-Priest with branching oak antlers, projecting 3/4 cream muzzle, sun-gold shoulder mantle, open ivory-lapis robes, hooves and Sun Grimoire (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "grimoire": "StagPriest_grimoire.png (32x32, groundY=29)",
+    "sun_bolt": "StagPriest_sun_bolt.png (32x32, groundY=29)"
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "style": "True Outlineless Chibi 3/4 Right-Facing Game Match",
+  "count": 30,
+  "characters": [
+    {
+      "id": "01_Sunblade_Paladin",
+      "race": "Human",
+      "job": "Sun Paladin",
+      "file": "01_Sunblade_Paladin.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 14,
+      "ok": true
+    },
+    {
+      "id": "02_Abyssal_Dreadknight",
+      "race": "Dreadborn",
+      "job": "Dreadknight",
+      "file": "02_Abyssal_Dreadknight.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "03_Crimson_Pyromancer",
+      "race": "Human",
+      "job": "Pyromancer",
+      "file": "03_Crimson_Pyromancer.png",
+      "bounds": {
+        "x": [
+          7,
+          20
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 13,
+      "ok": true
+    },
+    {
+      "id": "04_Verdant_Druid",
+      "race": "Elf",
+      "job": "Forest Druid",
+      "file": "04_Verdant_Druid.png",
+      "bounds": {
+        "x": [
+          8,
+          18
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 13,
+      "ok": true
+    },
+    {
+      "id": "05_Gilded_Dwarf",
+      "race": "Dwarf",
+      "job": "Runesmith",
+      "file": "05_Gilded_Dwarf.png",
+      "bounds": {
+        "x": [
+          7,
+          21
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 18,
+      "ok": true
+    },
+    {
+      "id": "06_Lunar_Kitsune",
+      "race": "Kitsune",
+      "job": "Shrine Dancer",
+      "file": "06_Lunar_Kitsune.png",
+      "bounds": {
+        "x": [
+          6,
+          22
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 12,
+      "ok": true
+    },
+    {
+      "id": "07_Jade_Kunoichi",
+      "race": "Human",
+      "job": "Kunoichi",
+      "file": "07_Jade_Kunoichi.png",
+      "bounds": {
+        "x": [
+          6,
+          23
+        ],
+        "y": [
+          14,
+          29
+        ],
+        "h": 16
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "08_Azure_Kenshi",
+      "race": "Human",
+      "job": "Samurai",
+      "file": "08_Azure_Kenshi.png",
+      "bounds": {
+        "x": [
+          7,
+          25
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 12,
+      "ok": true
+    },
+    {
+      "id": "09_Aegis_Valkyrie",
+      "race": "Valkyrie",
+      "job": "Sun Valkyrie",
+      "file": "09_Aegis_Valkyrie.png",
+      "bounds": {
+        "x": [
+          8,
+          19
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 17,
+      "ok": true
+    },
+    {
+      "id": "10_Moss_Slime_Squire",
+      "race": "Slime",
+      "job": "Slime Squire",
+      "file": "10_Moss_Slime_Squire.png",
+      "bounds": {
+        "x": [
+          7,
+          23
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 13,
+      "ok": true
+    },
+    {
+      "id": "11_Tide_Corsair",
+      "race": "Human",
+      "job": "Tide Corsair",
+      "file": "11_Tide_Corsair.png",
+      "bounds": {
+        "x": [
+          7,
+          24
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 15,
+      "ok": true
+    },
+    {
+      "id": "12_Astral_Witch",
+      "race": "Human",
+      "job": "Astral Witch",
+      "file": "12_Astral_Witch.png",
+      "bounds": {
+        "x": [
+          7,
+          19
+        ],
+        "y": [
+          11,
+          29
+        ],
+        "h": 19
+      },
+      "colors": 15,
+      "ok": true
+    },
+    {
+      "id": "13_Lich_Necromancer",
+      "race": "Undead",
+      "job": "Arch-Lich",
+      "file": "13_Lich_Necromancer.png",
+      "bounds": {
+        "x": [
+          8,
+          19
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "14_Vampire_Count",
+      "race": "Vampire",
+      "job": "Blood Count",
+      "file": "14_Vampire_Count.png",
+      "bounds": {
+        "x": [
+          8,
+          25
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "15_Clockwork_Automaton",
+      "race": "Automaton",
+      "job": "Steam Golem",
+      "file": "15_Clockwork_Automaton.png",
+      "bounds": {
+        "x": [
+          8,
+          19
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "16_Tengu_Tempest",
+      "race": "Tengu",
+      "job": "Wind Monk",
+      "file": "16_Tengu_Tempest.png",
+      "bounds": {
+        "x": [
+          5,
+          24
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "17_Phantom_Lantern",
+      "race": "Spirit",
+      "job": "Lantern Wisp",
+      "file": "17_Phantom_Lantern.png",
+      "bounds": {
+        "x": [
+          8,
+          19
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "18_Spore_Bombardier",
+      "race": "Myconid",
+      "job": "Spore Gunner",
+      "file": "18_Spore_Bombardier.png",
+      "bounds": {
+        "x": [
+          7,
+          22
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 17,
+      "ok": true
+    },
+    {
+      "id": "19_Scorpion_Sandblade",
+      "race": "Sandborn",
+      "job": "Venom Blade",
+      "file": "19_Scorpion_Sandblade.png",
+      "bounds": {
+        "x": [
+          5,
+          25
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "20_Plague_Apothecary",
+      "race": "Alchemist",
+      "job": "Plague Doctor",
+      "file": "20_Plague_Apothecary.png",
+      "bounds": {
+        "x": [
+          7,
+          18
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "21_Storm_Djinn",
+      "race": "Djinn",
+      "job": "Stormcaller",
+      "file": "21_Storm_Djinn.png",
+      "bounds": {
+        "x": [
+          8,
+          18
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "22_Chrono_Weaver",
+      "race": "Human",
+      "job": "Time Weaver",
+      "file": "22_Chrono_Weaver.png",
+      "bounds": {
+        "x": [
+          5,
+          19
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 14,
+      "ok": true
+    },
+    {
+      "id": "23_Cactus_Desperado",
+      "race": "Florakin",
+      "job": "Gunslinger",
+      "file": "23_Cactus_Desperado.png",
+      "bounds": {
+        "x": [
+          7,
+          19
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 15,
+      "ok": true
+    },
+    {
+      "id": "24_Anubis_Hound",
+      "race": "Jackal",
+      "job": "Anubis Guard",
+      "file": "24_Anubis_Hound.png",
+      "bounds": {
+        "x": [
+          7,
+          20
+        ],
+        "y": [
+          10,
+          29
+        ],
+        "h": 20
+      },
+      "colors": 12,
+      "ok": true
+    },
+    {
+      "id": "25_Owl_Arbalest",
+      "race": "Owlfolk",
+      "job": "Crossbowman",
+      "file": "25_Owl_Arbalest.png",
+      "bounds": {
+        "x": [
+          7,
+          20
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "26_Crimson_Banshee",
+      "race": "Spirit",
+      "job": "Banshee",
+      "file": "26_Crimson_Banshee.png",
+      "bounds": {
+        "x": [
+          8,
+          18
+        ],
+        "y": [
+          14,
+          29
+        ],
+        "h": 16
+      },
+      "colors": 11,
+      "ok": true
+    },
+    {
+      "id": "27_Frost_Reaver",
+      "race": "Human",
+      "job": "Frost Reaver",
+      "file": "27_Frost_Reaver.png",
+      "bounds": {
+        "x": [
+          7,
+          24
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 17,
+      "ok": true
+    },
+    {
+      "id": "28_Bee_Lancer",
+      "race": "Insectoid",
+      "job": "Bee Lancer",
+      "file": "28_Bee_Lancer.png",
+      "bounds": {
+        "x": [
+          5,
+          25
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 9,
+      "ok": true
+    },
+    {
+      "id": "29_Oni_Kanabo",
+      "race": "Oni",
+      "job": "Oni Brute",
+      "file": "29_Oni_Kanabo.png",
+      "bounds": {
+        "x": [
+          7,
+          24
+        ],
+        "y": [
+          12,
+          29
+        ],
+        "h": 18
+      },
+      "colors": 10,
+      "ok": true
+    },
+    {
+      "id": "30_Void_Astronaut",
+      "race": "Starchild",
+      "job": "Void Ranger",
+      "file": "30_Void_Astronaut.png",
+      "bounds": {
+        "x": [
+          7,
+          20
+        ],
+        "y": [
+          13,
+          29
+        ],
+        "h": 17
+      },
+      "colors": 11,
+      "ok": true
+    }
+  ]
+}

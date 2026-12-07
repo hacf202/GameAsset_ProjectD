@@ -1,0 +1,40 @@
+{
+  "name": "CatfolkDuelistT3",
+  "description": "Outlineless 32x32 Catfolk Duelist Tier 3 (Grand Musketeer Sovereign) with snug wide-brimmed teal-gold Musketeer hat with ear-slits & white plume, crimson half-cape, swishing tabby tail and Sovereign Master Rapier (Ground Y=29)",
+  "cell_size_px": [
+    32,
+    32
+  ],
+  "ground_y": 29,
+  "recommended_scale": 6,
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+    },
+    "die": {
+      "row": 3,
+      "frames": 4,
+      "fps": 10,
+      "loop": false
+    }
+  },
+  "separate_parts": {
+    "rapier": "CatfolkDuelistT3_rapier.png (32x32, groundY=29)",
+    "thrust_flash": "CatfolkDuelistT3_thrust_flash.png (32x32, groundY=29)"
+  }
+}
